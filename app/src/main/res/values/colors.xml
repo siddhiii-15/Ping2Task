@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#1E1E2E</color>
+    <color name="colorPrimaryDark">#121218</color>
+    <color name="colorAccent">#90CAF9</color>
+
+    <color name="colorBackground">#121218</color>
+    <color name="colorSurface">#1E1E2E</color>
+    <color name="colorSurfaceVariant">#2A2A3C</color>
+
+    <color name="colorOnPrimary">#E0E0E0</color>
+    <color name="colorOnSurface">#E0E0E0</color>
+    <color name="colorOnSurfaceVariant">#B0B0C0</color>
+    <color name="colorTextSecondary">#9E9EB0</color>
+    <color name="colorButtonTextDark">#08111C</color>
+    <color name="colorButtonDangerText">#FFFFFF</color>
+
+    <color name="colorNavBackground">#1A1A2A</color>
+    <color name="colorNavSelected">#90CAF9</color>
+    <color name="colorNavUnselected">#6E6E80</color>
+
+    <color name="urgencyHigh">#E53935</color>
+    <color name="urgencyMedium">#FB8C00</color>
+    <color name="urgencyLow">#43A047</color>
+
+    <color name="colorCard">#252538</color>
+    <color name="colorCardStroke">#353548</color>
+
+    <color name="colorCompleted">#66BB6A</color>
+    <color name="colorExpired">#EF5350</color>
+    <color name="colorDanger">#D64A4A</color>
+
+    <color name="colorCheckbox">#90CAF9</color>
+    <color name="colorDialogButton">#90CAF9</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

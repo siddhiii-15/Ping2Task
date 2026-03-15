@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">Task Auto</string>
+    <string name="tab_pending">Pending</string>
+    <string name="tab_completed">Completed</string>
+    <string name="tab_expired">Expired</string>
+    <string name="deadline_label">Deadline: %s</string>
+    <string name="urgency_label">Urgency: %s</string>
+    <string name="complete_button">Complete</string>
+    <string name="no_tasks">No tasks to display</string>
+    <string name="deadline_exceeded">Deadline Exceeded</string>
+    <string name="permission_title">Notification Access Required</string>
+    <string name="permission_message">This app needs notification access to automatically capture and convert your notifications into tasks.\n\nPlease enable notification access for Task Auto in the next screen.</string>
+    <string name="grant_permission">Grant Access</string>
+    <string name="permission_granted">Listening for notifications…</string>
+    <string name="delete_all_button">Delete All</string>
+    <string name="delete_all_title">Delete all tasks?</string>
+    <string name="delete_all_message">This will permanently remove pending, completed, and expired tasks.</string>
+    <string name="delete_all_confirm">Delete Everything</string>
+    <string name="delete_all_success">All tasks deleted</string>
+    <string name="filter_apps_button">Filter Apps</string>
+    <string name="filter_dialog_title">Choose apps to read</string>
+    <string name="filter_dialog_hint">Pick the apps whose notifications should be converted into tasks.</string>
+    <string name="filter_save">Save</string>
+    <string name="filter_saved">App filter saved</string>
+    <string name="filter_allow_all">Allow All</string>
+    <string name="filter_allow_all_saved">Reading notifications from all apps</string>
+    <string name="filter_no_apps">No installed apps found for filtering</string>
+    <string name="filter_select_one">Select at least one app, or tap Allow All.</string>
+
+    <!-- Contact Filter -->
+    <string name="filter_contacts_button">Filter Contacts</string>
+    <string name="contact_filter_title">Block contacts</string>
+    <string name="contact_filter_hint">Select contacts whose notifications should be ignored for privacy.</string>
+    <string name="contact_filter_saved">Contact filter saved</string>
+    <string name="contact_filter_cleared">Contact filter cleared — all contacts allowed</string>
+    <string name="contact_filter_no_contacts">No contacts found on this device</string>
+    <string name="contact_filter_clear">Clear All</string>
+    <string name="contact_permission_needed">Contacts permission is required to use this feature</string>
+
+    <!-- Edit / Delete -->
+    <string name="edit_task_title">Edit Task</string>
+    <string name="edit_task_name_hint">Task Name</string>
+    <string name="edit_deadline_hint">Deadline (e.g. Tomorrow, Monday)</string>
+    <string name="edit_urgency_label">Urgency</string>
+    <string name="urgency_low">Low</string>
+    <string name="urgency_medium">Medium</string>
+    <string name="urgency_high">High</string>
+    <string name="edit_save">Save</string>
+    <string name="edit_task_name_required">Task name is required</string>
+    <string name="task_updated">Task updated</string>
+    <string name="delete_task_title">Delete task?</string>
+    <string name="delete_task_message">This task will be permanently removed.</string>
+    <string name="delete_task_confirm">Delete</string>
+    <string name="task_deleted">Task deleted</string>
+
+    <!-- Manual Add -->
+    <string name="add_task_title">Add Task</string>
+    <string name="task_added">Task added</string>
+</resources>
